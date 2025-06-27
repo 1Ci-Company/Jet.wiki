@@ -18,6 +18,7 @@ Welcome to the official documentation for **1C:Jet** — your guide to understan
 - [❓ How to](how-to)
     - [Step-by-step implementation](step-by-step-implementation)
 - [📫 Contact & Support](contact)
+
 ---
 ## 📞 Need Help?
 
