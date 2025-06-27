@@ -1,31 +1,23 @@
 # 🏠 Welcome to the 1C:Jet Wiki
 Welcome to the official documentation for **1C:Jet** — your guide to understanding, installing, contributing to, and using the project.
 ## 📌 Overview
+
 **1C:Jet** is an application built on the 1C platform designed for beginners learning 1C development. Its mission is to introduce users to the flexibility and broad capabilities of the 1C platform through a practical, functional, open sourse project.
+
 ---
 ## 📚 Table of Contents
 - [🔧 Getting Started](getting-started)
 - [🚀 Installation Guide](installation)
+    - [how to install platform](platform-installation)
+    - [how to install Jet using the installer](jet-installation-release)
+    - [how to install Jet using the repository](jet-installation-repository)
 - [💡 Features](features)
 - [📂 Architecture Overview](architecture)
 - [🤝 Contributing](contributing)
 - [📦 Releases & Changelog](changelog)
-- [❓ FAQ](faq)
-- [🔐 Security Guidelines](security)
+- [❓ How to](how-to)
+    - [Step-by-step implementation](step-by-step-implementation)
 - [📫 Contact & Support](contact)
----
-## 🧭 Quick Start
-To get started quickly:
-
-```bash
-git clone https://github.com/1Ci-Company/Jet
-cd Jet
-npm install
-npm run dev
-```
-
-See the [Getting Started](getting-started) page for full setup instructions.
-
 ---
 ## 📞 Need Help?
 
