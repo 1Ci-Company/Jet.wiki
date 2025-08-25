@@ -7,16 +7,12 @@ Welcome to the official documentation for **1C:Jet** — your guide to understan
 ---
 ## 📚 Table of Contents
 - [🔧 Getting Started](getting-started)
-- [🚀 Installation Guide](installation)
-    - [how to install platform](platform-installation)
-    - [how to install Jet using the installer](jet-installation-release)
-    - [how to install Jet using the repository](jet-installation-repository)
 - [💡 Features](features)
-- [📂 Architecture Overview](architecture)
+- [🚀 Guides](guides)
+    - [how to install platform](platform-installation)
+    - [how to install Jet using the installer](How-to-install-Jet-using-the-installer)
+    - [how to install Jet using the repository](How-to-install-Jet-using-the-repository)
 - [🤝 Contributing](contributing)
-- [📦 Releases & Changelog](changelog)
-- [❓ How to](how-to)
-    - [Step-by-step implementation](step-by-step-implementation)
 - [📫 Contact & Support](contact)
 
 ---
