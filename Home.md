@@ -1,8 +1,9 @@
 # 🌍 Welcome to the 1C:Jet Wiki
+
 This wiki is available in two languages:  
 Bu wiki iki dilde mevcuttur:
-- English Documentation
-- Türkçe Dokümantasyon
+- [English Documentation](#-welcome-to-the-1cjet-wiki-en)
+- [Türkçe Dokümantasyon](#-1cjet-wikiye-hoş-geldiniz-tr)
 ---
 
 # 🏠 Welcome to the 1C:Jet Wiki (EN)
@@ -50,7 +51,7 @@ Amacı, kullanıcıları pratik, işlevsel ve açık kaynaklı bir proje aracıl
 
 ---
 
-## 📞 Need Help?
+# 📞 Need Help?
 
 For questions, bug reports, or suggestions:
 * Ask questions, and share feedbackin our Telegram group [t.me/jet1ci](https://t.me/jet1ci)
