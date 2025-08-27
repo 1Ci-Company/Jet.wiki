@@ -15,17 +15,17 @@ Welcome to the official documentation for **1C:Jet** — your guide to understan
 
 ---
 ## 📚 Table of Contents
-- [🔧 Getting Started](getting-started)
-- [💡 Features](features)
+- [🔧 Getting started](Getting-started)
+- [💡 Features](Features)
 - 📘 Guides
   - 💻 Installation Guides
-    - [how to install platform](How-to-install-platform)
-    - [how to install Jet using the installer](How-to-install-Jet-using-the-installer)
-    - [how to install Jet using the repository](How-to-install-Jet-using-the-repository)
+    - [1C:Enterprise platform installation guide](How-to-install-platform)
+    - [how to install 1C:Jet using the installer](How-to-install-Jet-using-the-installer)
+    - [how to install 1C:Jet using the repository](How-to-install-Jet-using-the-repository)
   - 🚀 Guides
     - [Initial Setup Guide](https://github.com/1Ci-Company/Jet/wiki/1C:Jet-Initial-Setup-Guide)
     - [How to Start Using 1C:Jet](https://github.com/1Ci-Company/Jet/wiki/How-to-Start-Using-1C:Jet)
-- [🤝 Contributing](contributing)
+- [🤝 Contributing](Contributing)
 
 ---
 # 🏠 1C:Jet Wiki'ye Hoş Geldiniz (TR)
@@ -41,13 +41,13 @@ Amacı, kullanıcıları pratik, işlevsel ve açık kaynaklı bir proje aracıl
 - [💡 Özellikler](Özellikler)
 - 📘 Kılavuzlar
   - 💻 Kurulum Kılavuzları
-    - [how to install platform](How-to-install-platform)
-    - [how to install Jet using the installer](How-to-install-Jet-using-the-installer)
-    - [how to install Jet using the repository](How-to-install-Jet-using-the-repository)
+    - [1C:Enterprise platform kurulum rehberi](Platform-kurulum-rehberi)
+    - [1C:Jet kurulum paketi ile nasıl kurabilirsiniz](Jet-Kurulum-Paketi-ile-Nasıl-Kurabilirsiniz)
+    - [1C:Jet repository kullanarak nasıl kurabilirsiniz](Jet-repository-kullanarak-nasıl-kurabilirsiniz)
   - 🚀 Kılavuzlar
     - [İlk kurulum kılavuzu](https://github.com/1Ci-Company/Jet/wiki/%C4%B0lk-kurulum-k%C4%B1lavuzu)
     - [1C:Jet kullanmaya hazırlık](https://github.com/1Ci-Company/Jet/wiki/1C:Jet-kullanmaya-haz%C4%B1rl%C4%B1k)
-- [🤝 Katkıda Bulunma](contributing-tr)
+- [🤝 Katkıda bulunma](Katkıda-bulunma)
 
 ---
 
