@@ -56,4 +56,3 @@ Amacı, kullanıcıları pratik, işlevsel ve açık kaynaklı bir proje aracıl
 For questions, bug reports, or suggestions:
 * Ask questions, and share feedbackin our Telegram group [t.me/jet1ci](https://t.me/jet1ci)
 * Join the discussion on [GitHub Discussions](https://github.com/1Ci-Company/Jet/discussions)
-* Check out the [FAQ](faq)
