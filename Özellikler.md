@@ -25,7 +25,7 @@ Genel bir kaynaktan entegre SSL, şu özellikleri içerir:
 - **Satış faturası** belgesi eklendi  
 - Ürün ve karşı tarafa göre filtrelenebilir **Satış raporu** eklendi  
 ---
-## ambar yönetimi
+## Ambar yönetimi
 - Negatif bakiye kontrolü ile **Ambar katalogları** eklendi  
 - Belgeler eklendi:
   - Envanter artırımı (başlangıç bakiyeleri için)  
