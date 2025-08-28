@@ -2,7 +2,7 @@
 **1C:Jet**, 1C geliştirmeyi öğrenen yeni başlayanlar için pratik ve işlevsel bir ortam sunar.  
 Aşağıda mevcut sürümdeki ana özelliklerin bir özeti yer almaktadır.
 ---
-## temel işlevler (SSL)
+## Temel işlevler (SSL)
 Genel bir kaynaktan entegre SSL, şu özellikleri içerir:
 - Kullanıcı ve yetki yönetimi  
 - Dış raporlar ve veri işleme  
@@ -15,26 +15,26 @@ Genel bir kaynaktan entegre SSL, şu özellikleri içerir:
 - İşaretlenen nesnelerin silinmesi  
 - Rapor özelleştirme seçenekleri  
 ---
-## satın almalar
+## Satın almalar
 - Kataloglar eklendi: Karşı taraflar, Ürünler, Vergi oranları  
 - **Tedarikçi faturası** belgesi eklendi  
 - Ürün ve karşı tarafa göre filtrelenebilir **Satın Alma raporu** eklendi  
 ---
-## satışlar
+## Satışlar
 - Fiyat türleri ve fiyat listeleri eklendi  
 - **Satış faturası** belgesi eklendi  
 - Ürün ve karşı tarafa göre filtrelenebilir **Satış raporu** eklendi  
 ---
-## depo yönetimi
-- Negatif bakiye kontrolü ile **Depo katalogları** eklendi  
+## ambar yönetimi
+- Negatif bakiye kontrolü ile **Ambar katalogları** eklendi  
 - Belgeler eklendi:
   - Envanter artırımı (başlangıç bakiyeleri için)  
   - Envanter düşümü  
   - Envanter transferi  
-- Satış ve satın alma belgelerine **Depo** alanı eklendi  
-- **Depo bakiye raporu** eklendi  
+- Satış ve satın alma belgelerine **Ambar** alanı eklendi  
+- **Ambar bakiye raporu** eklendi  
 ---
-## kasa & banka
+## Kasa & banka
 - Kataloglar eklendi:
   - Kasa hesapları  
   - Banka hesapları  
@@ -46,11 +46,11 @@ Genel bir kaynaktan entegre SSL, şu özellikleri içerir:
   - Diğer (manuel girişler ve bakiyeler için)  
 - **Kasa bakiye raporu** eklendi  
 ---
-## borçlar & alacaklar (ap/ar)
+## Borçlar & alacaklar (ap/ar)
 - **Avans ödemeler** desteği eklendi  
 - Müşteri ve tedarikçilerle karşılıklı mutabakat raporları eklendi  
 ---
-## maliyet & kâr analizi
+## Maliyet & kâr analizi
 - Belge sıralaması ile ortalama maliyet takibi uygulandı  
 - Raporlar eklendi:
   - Stoktaki ürünlerin maliyeti  
