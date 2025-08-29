@@ -42,7 +42,7 @@ Genel bir kaynaktan entegre SSL, şu özellikleri içerir:
   - Kasa tahsilatı / Kasa fişi  
   - Banka tahsilatı / Banka ödemesi  
 - İki işlem eklendi:
-  - Karşı taraf işlemi  
+  - Cari işlemi  
   - Diğer (manuel girişler ve bakiyeler için)  
 - **Kasa bakiye raporu** eklendi  
 ---
