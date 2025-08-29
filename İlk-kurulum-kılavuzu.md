@@ -20,7 +20,7 @@ Uygulamanın en son sürümünü buradan indirebilirsiniz
 
 * Sunucu çalışmasını destekleyen 1C platform bileşenleri
 
-Seçtiğiniz kurulum için sisteminizin hazır olduğundan emin olun. Teknik gereksinimler ve kurulum talimatları için bkz. [1C:Enterprise. Yönetici Kılavuzu](https://kb.1ci.com/1C_Enterprise_Platform/Guides/Administrator_Guides/1C_Enterprise_8.3.24_Administrator_Guide._Client_Server_Mode/).
+Seçtiğiniz kurulum için sisteminizin hazır olduğundan emin olun. Teknik gereksinimler ve kurulum talimatları için bkz. [1C:Enterprise. Yönetici Kılavuzu](https://kb.1ci.com/1C_Enterprise_Platform/Guides/Administrator_Guides/1C_Enterprise_8.3.24_Administrator_Guide._Client_Server_Mode/?language=tr).
 
 ![][image1]
 
@@ -38,7 +38,7 @@ Seçtiğiniz kurulum için sisteminizin hazır olduğundan emin olun. Teknik ger
 
 Başka bir şey yapmadan önce 1C:Jet tabanınızı **Enterprise Modu**'nda açın (Designer Modu'nda değil). Sistemi kullanacağınız ve günlük işleriniz için ayarlayacağınız mod budur.
 
-✅ Enterprise Modu kullanıcıların normal çalışma modudur. Designer Modu ise geliştiricilere yönelik olup teknik düzeltmeler için kullanılır. 
+✅ Enterprise Modu kullanıcıların normal çalışma modudur. Tasarımcı modu ise geliştiricilere yönelik olup teknik düzeltmeler için kullanılır. 
 
 ![][image6]
 
@@ -49,7 +49,7 @@ Ardından, **Yönetici yetkilerine** sahip bir kullanıcı ekleyin. Bu kullanıc
 ![][image9]  
 ![][image10]
 
-Yöneticiyi oluşturduktan sonra **tabanı tekrar açıp bu kullanıcı hesabıyla giriş yapın**. Böylece, kurulum boyunca tüm ayarlara ve özelliklere erişebilirsiniz.
+Yöneticiyi oluşturduktan sonra **1C:Jet'i tekrar açıp bu kullanıcı hesabıyla giriş yapın**. Böylece, kurulum boyunca tüm ayarlara ve özelliklere erişebilirsiniz.
 
 ---
 
@@ -133,7 +133,7 @@ Diğer para birimlerinde yapılan tüm işlemler otomatik olarak bu para birimin
 
 * Satın alma veya satış belgeleri oluştururken ürün seçimi için hangi alanları kullanmak istiyorsunuz?
 
-* Varyanlara veya başka özelliklere (ör. boy, marka vb.) göre ürün takibi yapmak istiyor musunuz?
+* Varyantlara veya başka özelliklere (ör. boy, marka vb.) göre ürün takibi yapmak istiyor musunuz?
 
 Varsayılan olarak kullanılabilir olmayan ek bilgiler saklamanız gerekiyorsa **"Ek öznitelikler" aracını kullanarak özel alanlar ekleyebilirsiniz**. Bu sayede, sistemi işletmenizin ihtiyaçları doğrultusunda özelleştirebilirsiniz.
 
