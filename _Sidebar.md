@@ -16,6 +16,8 @@
 
 [How to Start Using 1C:Jet](https://github.com/1Ci-Company/Jet/wiki/How-to-Start-Using-1C:Jet)
 
+[How to Send E‐Invoices via EDM](https://github.com/1Ci-Company/Jet/wiki/How-to-Send-E%E2%80%90Invoices-via-EDM)
+
 [Contributing](https://github.com/1Ci-Company/Jet/wiki/Contributing)
 
 ### Türkçe Dokümantasyon
@@ -33,5 +35,7 @@
 [İlk kurulum kılavuzu](https://github.com/1Ci-Company/Jet/wiki/%C4%B0lk-kurulum-k%C4%B1lavuzu)
 
 [1C:Jet kullanmaya hazırlık](https://github.com/1Ci-Company/Jet/wiki/1C:Jet-kullanmaya-haz%C4%B1rl%C4%B1k)
+
+[EDM ile E‐Fatura Gönderme](https://github.com/1Ci-Company/Jet/wiki/EDM-ile-E%E2%80%90Fatura-G%C3%B6nderme)
 
 [Katkıda bulunma](https://github.com/1Ci-Company/Jet/wiki/Katk%C4%B1da-bulunma)
